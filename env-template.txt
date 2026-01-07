@@ -1,0 +1,23 @@
+# Visual Crossing Weather API Configuration
+WEATHER_API_KEY=
+
+# Location Configuration (Latitude and Longitude)
+LOCATION_LATITUDE=37.7749
+LOCATION_LONGITUDE=-122.4194
+LOCATION_NAME=San Francisco
+
+# MongoDB Configuration
+MONGODB_URI=
+
+# Application Configuration
+DATABASE_NAME=weather_monitoring
+COLLECTION_NAME=weather_data
+
+# Scheduler Configuration
+# Time to run daily check (24-hour format, e.g., "09:00")
+DAILY_RUN_TIME=09:00
+
+# Logging Configuration
+LOG_LEVEL=INFO
+LOG_FILE=weather_monitor.log
+
